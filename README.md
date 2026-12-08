@@ -86,8 +86,17 @@ The Excel workbook contains these eight sheets:
 
 ## Citation
 
-A DOI has **not** yet been assigned. After publishing this repository through Zenodo, replace this section with the DOI-specific citation and badge. Do not cite a placeholder DOI.
+## Published Dataset
 
+The dataset is published on Mendeley Data:
+
+**DOI:** [https://doi.org/10.17632/tx6rv7xr8r.1](https://doi.org/10.17632/tx6rv7xr8r.1)
+
+**Citation:**
+
+Faraji, R. (2026). *Simulated Michaelis–Menten dataset for advertising budget allocation* (Version 1) [Data set]. Mendeley Data. https://doi.org/10.17632/tx6rv7xr8r.1
+
+The dataset consists of synthetic data generated using a Michaelis–Menten response model. See the Mendeley Data record for the published dataset and its documentation.
 ## License
 
 The depositor must select and confirm a license before public release. See `LICENSE_SELECTION_REQUIRED.txt` and `zenodo_metadata_template.md`.
