@@ -1,0 +1,1 @@
+No license has been applied in this package because the rights holder must select and confirm the reuse terms before public release. Zenodo requires a license at publication. Review whether CC BY 4.0 is appropriate for the dataset and whether code should use a separate software license. Do not publish with this notice as a substitute for a license.
