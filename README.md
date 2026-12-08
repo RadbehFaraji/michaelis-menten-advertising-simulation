@@ -36,7 +36,6 @@ The simulation uses four advertising channels, ten spend levels per channel, and
 | `docs/METHODOLOGY.md` | Data-generating process, design, and modeling notes. |
 | `docs/DATA_DICTIONARY.md` | Column definitions and workbook sheet inventory. |
 | `docs/PERSIAN_UPLOAD_GUIDE.md` | Persian step-by-step publication guide. |
-| `zenodo_metadata_template.md` | Metadata to copy into Zenodo; author details and license must be completed by the depositor. |
 
 ## Simulation design
 
